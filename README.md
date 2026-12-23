@@ -1,4 +1,4 @@
-# Claude AI Chat Interface - Oroboros-Anthropic
+# Claude Desktop by Oroboros / Anthropic
 
 A modern, responsive chat interface for Claude AI models (Opus, Fable, Capybara) connected to the Oroboros-Anthropic infrastructure.
 
