@@ -2,6 +2,21 @@
 
 A modern, responsive chat interface for Claude AI models (Opus, Fable, Capybara) connected to the Oroboros-Anthropic infrastructure.
 
+## Screenshots
+
+<p align="center"><img src="docs/screens/desktop-landing.png" alt="Desktop landing screen" width="820"></p>
+
+<p align="center">
+  <img src="docs/screens/desktop-glm-prime-agent.png" alt="Model chat with Prime Agent" width="400">
+  <img src="docs/screens/desktop-comms-whatsapp.png" alt="Claude Communications bridge" width="400">
+</p>
+
+<p align="center">
+  <img src="docs/screens/desktop-3d-archive.png" alt="3D Archive" width="400">
+  <img src="docs/screens/desktop-visual-shield.png" alt="Visual data shield" width="400">
+</p>
+
+Desktop page: <https://oroboroslabs-ai.github.io/anthropic/claude-desktop.html>
 ## 🎯 Features
 
 - **3 Claude Models**: Opus 9.6GB, Fable 9.6GB, Capybara 9.6GB
